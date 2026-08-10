@@ -1,0 +1,29 @@
+@startuml usecase
+left to right direction
+actor "utilisateur" as u
+
+rectangle "gestion ventes_et_dettes"{
+   ' usecase "enregistrer vente" as EV
+    'usecase "enregistrer client" as EC
+    'usecase "enregistrer produit" as EP
+    'usecase "lister commandes" as LC
+    'usecase "annuler commande" as AC
+    'usecase "livrer commande" as LivC
+    'usecase "lister produit" as LS
+ 
+}
+
+'u->EV
+'u->EC
+
+'ASC ..> VV: <<include>>
+'ASC ..> TCA: <<include>>
+
+'LC<..LivC : <<extend>>
+'LC<..AC : <<extend>>
+'LC<..LS : <<extend>>
+
+
+
+
+@enduml
